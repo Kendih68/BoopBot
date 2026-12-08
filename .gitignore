@@ -1,0 +1,23 @@
+# Arduino build output
+build/
+*.elf
+*.bin
+*.map
+*.hex
+*.o
+*.d
+
+# IDE and operating-system files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Local secrets and backup files
+.env
+.env.*
+!.env.example
+*.bak
+*.tmp
